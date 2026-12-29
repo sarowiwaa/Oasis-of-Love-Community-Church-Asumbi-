@@ -27,7 +27,7 @@ body {
     font-family: Georgia, "Times New Roman", serif;
     background:
         linear-gradient(rgba(4,12,27,.76),rgba(4,12,27,.88)),
-        url("church.jpg") center 42% / cover fixed,
+        url("Church.jpg") center 42% / cover fixed,
         #071326;
     overflow-x: hidden;
 }
